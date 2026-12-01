@@ -50,3 +50,42 @@ The universe is hand-picked, exposing the study to selection and survivorship bi
 
 ## Next steps
 Run live mode, inspect missing observations and adjusted prices, compare results with the demo, and write your own interpretation. Extend the model with monthly rebalancing, transaction costs and rolling-window validation.
+
+## Historical Market Analysis
+
+The analysis uses historical adjusted market prices retrieved through Yahoo Finance.
+
+### Portfolio Performance
+
+| Metric | Equal Weight | Optimised | SPY |
+|---|---:|---:|---:|
+| CAGR | 26.71% | 25.43% | 21.34% |
+| Annualised Mean Return | 24.43% | 23.80% | 20.68% |
+| Annualised Volatility | 12.21% | 15.12% | 16.37% |
+| Sharpe Ratio | 1.6732 | 1.3093 | 1.0191 |
+| Maximum Drawdown | -13.25% | -15.63% | -18.76% |
+
+### Key Findings
+
+- The equally weighted portfolio achieved the highest risk-adjusted return in the evaluation sample.
+- Portfolio optimisation did not outperform the simpler equal-weight strategy.
+- Both portfolios outperformed the SPY benchmark across the reported metrics.
+- The findings illustrate the importance of diversification and estimation uncertainty in portfolio construction.
+
+### Portfolio Growth
+
+![Historical Portfolio Growth](outputs/historical/growth.png)
+
+### Drawdown Analysis
+
+![Historical Drawdown](outputs/historical/drawdown.png)
+
+### Asset Correlations
+
+![Historical Correlations](outputs/historical/correlations.png)
+
+### Validation and Limitations
+
+All three automated tests passed. Historical performance does not guarantee future returns. Results are sensitive to asset selection, evaluation periods and model assumptions.
+
+This project is for educational and research purposes, not investment advice.
